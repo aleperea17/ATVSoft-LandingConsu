@@ -47,7 +47,7 @@ window.CONSU = {
     sdk: "/api/track/sdk.js",
     // Token del webinar: sale de Webinars → Integraciones. Con el token, las visitas y los
     // registros se suman al embudo de ese webinar. Vacío = los registros se guardan igual.
-    token: ""
+    token: "JK5vE5P6R5sP6-tFurRh0A1wu8Z_904L"
   },
 
   // Mensajes de WhatsApp según de dónde llega la persona (sirve para saber qué canal vende)
