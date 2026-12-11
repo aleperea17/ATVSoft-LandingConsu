@@ -55,5 +55,5 @@ class Landing(SimpleHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    print(f"Landing en http://localhost:{PUERTO}  (API → {BACKEND})")
+    print(f"Landing en http://localhost:{PUERTO}  (API -> {BACKEND})")
     ThreadingHTTPServer(("127.0.0.1", PUERTO), Landing).serve_forever()
